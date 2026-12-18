@@ -32,6 +32,8 @@ Nei prossimi giorno credo che aggiungerò qualcosa se gia non è presente tra le
 
 Ho imparato soprattutto dai libri di "No Starch Press", ad esempio "Python Crash Course", nella 3 edizione, e lo stesso per C++.
 
+Per l'arcuino, il miglior libro è quello di Paolo Aliverti con il suo libro, che comprai all'età di 10 anni per capirci meglio con l'arduino, credo sia uno dei migliori libri disponibili in italiano sull'Arduino e il making, adesso anche se l'Arcuino sta passando (ESP, SBC, ai vibecoding,...) è comunque utile imparare il linguaggio di arduino per questi progetti.
+
 Per Il quantitative trading, e la finanza in generale, sto (adesso) leggendo il libro "Quantitative Trading" di Ernest P. Chan, mentre per nozioni di finanza in generale ho trovato un libro-PDF: "Essentials of quantitative finance", sulle 260 pagine, copre anche le basi della finanza, a partire dalle funzioni dei Broker e dei Prodotti Finanziar, pubblicherò anche il pdf, è comunque già online ed è gratis.
 
 Il libro di Ernest P Chan non è puramente un introduzione al trading quantitativo, ho scoperto sbattendoci contro che in realtà bisognava avere delle basi di matematica e finanza in generale, ma comunque se si mastica un po di programmazione e con l'uso del mio Claude (no vibecoding) spesso riesco a farmi spiegare i concetti.
